@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Nanaji%20Gundapu&fontSize=50&fontAlignY=40&desc=Mobile%20Full-Stack%20Developer%20🚀&descAlignY=60&animation=fadeIn" />
 
-# 👋 Hey, I'm Nanaji Gundapu
+# Nanaji Gundapu
 
 ### 🚀 Mobile Full-Stack Developer | React Native | Kotlin | Node.js
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=React+Native+Developer;Full-Stack+Engineer;Real-Time+Systems+Developer;WebRTC+%7C+Socket.IO+Specialist;Building+Scalable+Applications" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=500&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=React+Native+Developer;Mobile+Full-Stack+Developer;Building+Scalable+Applications" />
 
 <p align="center">
   <a href="mailto:gundapunanaji123@gmail.com">
@@ -30,9 +29,9 @@
 
 # 💫 About Me
 
-<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-🚀 Mobile Full-Stack Developer with 2+ years of experience
+Mobile Full-Stack Developer with experience building scalable mobile and web applications using React Native, Kotlin, Next.js, and Node.js.
 
 ⚡ Specialized in:
 - React Native
@@ -123,71 +122,6 @@
 
 ---
 
-# 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-## 🔹 SyncFlow
-
-Real-time collaboration platform with AI-powered workflows
-
-### ⚡ Features
-- Real-time messaging
-- Group chat
-- JWT + 2FA authentication
-- Ollama AI integration
-- Task automation
-
-### 🛠️ Tech
-React Native • React • Node.js • Socket.IO
-
-🔗 https://github.com/Nanaji123/SyncFlow
-
-</td>
-
-<td width="50%">
-
-## 🔹 ChronoScape
-
-Dynamic wallpaper engine with environmental transitions
-
-### ⚡ Features
-- Time-based synchronization
-- Smooth animations
-- MVVM architecture
-- Optimized rendering
-
-### 🛠️ Tech
-Kotlin • Android SDK • MVVM
-
-🔗 https://github.com/Nanaji123/chronoscape
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Nanaji123&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Nanaji123&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nanaji123&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 # 🏆 Achievements
 
 🏅 HackerEarth Hackathon Finalist (2023)
@@ -231,8 +165,8 @@ Kotlin • Android SDK • MVVM
 
 <div align="center">
 
-### 💻 "Building scalable apps with performance, creativity & real-time experiences."
+### 💻 Building scalable apps with performance & real-time experiences
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F2027,50:203A43,100:2C5364"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:2563EB,100:60A5FA"/>
 
 </div>
